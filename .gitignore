@@ -1,0 +1,13 @@
+# Локальные настройки Cursor (содержат токены — не коммитить)
+.cursor/
+
+# Токен бота — не коммитить
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
