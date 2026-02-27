@@ -56,3 +56,7 @@ python -m bot.main
 - `bot/services/weather.py` — запрос к Open-Meteo и форматирование ответа
 
 Погода берётся из открытого API [Open-Meteo](https://open-meteo.com/), регистрация и API-ключ не требуются.
+
+## Git
+
+Правила работы с Git и GitHub — в [docs/GIT.md](docs/GIT.md).
